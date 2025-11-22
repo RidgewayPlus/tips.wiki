@@ -1,1 +1,1 @@
-# A collection of tips and tricks relating to FreePBX
+# A collection of tips and tricks
